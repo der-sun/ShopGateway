@@ -1,5 +1,5 @@
 <Solution>
   <Project Path="ShopGateway.Application/ShopGateway.Application.csproj" />
   <Project Path="ShopGateway.Domain/ShopGateway.Domain.csproj" />
-  <Project Path="ShopGateway.Infrastructure/ShopGateway.Infrastructure.csproj" />
+  <Project Path="ShopGateway.Infrastructure/ShopGateway.Infrastructure.Database.csproj" />
 </Solution>
