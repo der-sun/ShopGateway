@@ -1,4 +1,4 @@
-﻿namespace ShopGateway.Application
+﻿namespace ShopGateway.Domain
 {
     public class Class1
     {
