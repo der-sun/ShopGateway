@@ -2,11 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace ShopGateway.Domain.Enums
+namespace ShopGateway.Domain.Enums;
+public enum UserRoles
 {
-    public enum UserRoles
-    {
-        User = 1,
-        Admin = 2
-    }
+    User = 1,
+    Admin = 2
 }
